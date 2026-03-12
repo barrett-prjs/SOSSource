@@ -1,0 +1,11 @@
+{
+  "factory_build_speed": 150,
+  "jamaica_port_region": 2262,
+  "player_defaults": {
+    "build_multiplier": 1.0,
+    "movement_multiplier": 1.0,
+    "strength_multiplier": 1.0
+  },
+  "port_build_speed": 100,
+  "province_annex_mode": "mod_menu"
+}
